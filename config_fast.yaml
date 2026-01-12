@@ -1,0 +1,18 @@
+db:
+  path: "crawler_data_fast.db"
+
+logic:
+  request_delay: 0.01 
+  max_docs: 30000
+  threads: 10
+  
+  seed_urls:
+    - "https://nplus1.ru/"
+    - "https://ru.wikipedia.org/wiki/Категория:Наука"
+    - "https://ru.wikipedia.org/wiki/Категория:Естественные_науки"
+
+  allowed_domains:
+    - "nplus1.ru"
+    - "ru.wikipedia.org"
+
+
