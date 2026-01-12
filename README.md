@@ -23,7 +23,7 @@
 
 1. **Сбор данных:**
    ```bash
-   python3 robot.py config.yaml
+   python3 robot.py config_fast.yaml
    ```
 
 2. **Построение индекса**  создает `index.bin`:
